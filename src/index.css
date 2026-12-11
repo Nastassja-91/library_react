@@ -832,3 +832,11 @@ select {
     padding-left: 0;
   }
 }
+html {
+    scroll-behavior: smooth;
+}
+
+a.btn {
+    display: inline-block;
+    text-decoration: none;
+}
